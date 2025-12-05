@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Haseł - Prosty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔐 Generator Haseł</h1>
+            <p class="subtitle">Wygeneruj bezpieczne hasło w 3 sekundy</p>
+        </header>
+        
+        <main>
+            <div class="password-display">
+                <div class="password-field" id="password">Kliknij "Generuj Hasło"</div>
+            </div>
+            
+            <div class="copy-container">
+                <button class="copy-btn" id="copyBtn">
+                    📋 Kopiuj hasło
+                </button>
+            </div>
+            
+            <div class="controls">
+                <div class="length-control">
+                    <label>
+                        Długość hasła: <span id="lengthValue" class="length-value">12</span>
+                    </label>
+                    <input type="range" id="lengthSlider" min="6" max="32" value="12">
+                </div>
+                
+                <div class="checkbox-group">
+                    <label class="checkbox">
+                        <input type="checkbox" id="uppercase" checked>
+                        <span>Wielkie litery (A-Z)</span>
+                    </label>
+                    <label class="checkbox">
+                        <input type="checkbox" id="lowercase" checked>
+                        <span>Małe litery (a-z)</span>
+                    </label>
+                    <label class="checkbox">
+                        <input type="checkbox" id="numbers" checked>
+                        <span>Cyfry (0-9)</span>
+                    </label>
+                    <label class="checkbox">
+                        <input type="checkbox" id="symbols" checked>
+                        <span>Znaki specjalne (!@#$)</span>
+                    </label>
+                </div>
+                
+                <div class="button-group">
+                    <button class="generate-btn" id="generateBtn">
+                        🔑 Generuj Hasło
+                    </button>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p class="footer-text">
+                Długość: <strong id="currentLength">12</strong> znaków | 
+                Stworzone przez <strong>PercivalLovecraft</strong>
+            </p>
+        </footer>
+    </div>
+    
+    <div class="notification" id="notification">
+        Hasło skopiowane!
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
